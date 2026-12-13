@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/quiverai",
-      "reviewedVersion": "2.0.90",
+      "reviewedVersion": "2.0.95",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.quiverAI`, `OpenAICompatibleResponsesModel`, `QuiverAITools`, `QuiverAIImageModel`, `QuiverAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.quiverAI`, `OpenAICompatibleResponsesModel`, `QuiverAITools`, `QuiverAIImageModel`, `QuiverAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-CHGgxw9+bN4iksHPOxhjw17qzmwC1SIS/fSCerOCE6UwclgK7fngIhJxY3ByEpmKkI4RjcQ9E4ibKUrSRJowMw==",
-      "sourceRef": "npm:@ai-sdk/quiverai@2.0.90",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-i4kTTrZDBeNDC4A8hRWdyPq3NB3zx2Ek4c8lqdL1Hc3XaU3LMJYFeB9AhcZMj4/re34Vk5YdOqQOp9MBtffPWg==",
+      "sourceRef": "npm:@ai-sdk/quiverai@2.0.95",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/quiverai request identity to 2.0.95."
     }
   ]
 }

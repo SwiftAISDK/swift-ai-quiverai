@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-quiverai",
-  "version": "1.3.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.3.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -21,29 +21,29 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Require Open Responses 1.2.0 for a compatible minimum Swift dependency graph. Upstream evidence reviewed against @ai-sdk/quiverai 2.0.90.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0, swift-ai-open-responses 1.1.0 to 1.2.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/quiverai request identity to 2.0.95.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-quiverai",
   "upstream": [
     {
       "name": "@ai-sdk/quiverai",
-      "reviewedVersion": "2.0.90",
+      "reviewedVersion": "2.0.95",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.quiverAI`, `OpenAICompatibleResponsesModel`, `QuiverAITools`, `QuiverAIImageModel`, `QuiverAIProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.quiverAI`, `OpenAICompatibleResponsesModel`, `QuiverAITools`, `QuiverAIImageModel`, `QuiverAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-CHGgxw9+bN4iksHPOxhjw17qzmwC1SIS/fSCerOCE6UwclgK7fngIhJxY3ByEpmKkI4RjcQ9E4ibKUrSRJowMw==",
-      "sourceRef": "npm:@ai-sdk/quiverai@2.0.90",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-i4kTTrZDBeNDC4A8hRWdyPq3NB3zx2Ek4c8lqdL1Hc3XaU3LMJYFeB9AhcZMj4/re34Vk5YdOqQOp9MBtffPWg==",
+      "sourceRef": "npm:@ai-sdk/quiverai@2.0.95",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/quiverai request identity to 2.0.95."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/PublishedModelCapabilities.swift",
-      "sha256": "01deabaae41007d6a68b7bf5fce539ab278e79b3a9ebf103e390722be4f1b0e8"
+      "sha256": "2e1dbf112d9b044b9ec62c73288883e61f976be83ba84240efaab3e47debdb23"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/QuiverAIErrors.swift",
@@ -86,7 +86,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/QuiverAIProvider.swift",
-      "sha256": "4d78f91409666acc348fc08bd57bde8b7027503a97648cf9b5ab2d7c4c79b2ba"
+      "sha256": "68cfb11f9139f65749e0746ce84ec6d852f8476e9f4e52863bb1e2a3dffd7d32"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/FixtureDownloadTransport.swift",
@@ -94,11 +94,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/QuiverAIProviderTests.swift",
-      "sha256": "aab77c72a1887cb196d11a43855c3cfb3ad77d2cab1cfa18a83a217fb6dd2ab0"
+      "sha256": "cf3aa758f65d31f3cbf7845c6a3ad3516e5459b3724e2f0aa51930dd2a92c642"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/QuiverResponsesCompatibilityTests.swift",
-      "sha256": "3e3d0ad4b520ec7b9a493c7230f090484f3aec20db8694c9f60eee9440d2f7ff"
+      "sha256": "d3e6acfbb861e2ca081e533232c0326b0f8831ea08ee95d7ba13153c826c4d26"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/TestSupport.swift",
