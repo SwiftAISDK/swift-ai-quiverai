@@ -23,6 +23,6 @@
         "description": "Optional base URL override; defaults to https://api.quiver.ai/v1."
       }
     ],
-    "notes": "QuiverAI Arrow models for SVG generation, vectorization, animation and editing, plus Arrow language models over the Responses API. Image results are SVG documents returned as base64-encoded markup."
+    "notes": "QuiverAI Arrow models including Arrow 2.5 and Telos for SVG generation, vectorization, animation and editing, plus Arrow language models over the Responses API. Image results are SVG documents returned as base64-encoded markup."
   }
 ]

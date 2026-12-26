@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.4.0
 
-- Refresh the @ai-sdk/quiverai request identity to 2.0.95.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Support Arrow 2.5 and Telos, model-specific sampling and per-image MIME types.
+  Compatibility: Requires SwiftAI core 2.0.0 for per-image media types.

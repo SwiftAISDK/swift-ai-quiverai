@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-quiverai",
-  "version": "1.3.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.0",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-open-responses",
-      "from": "1.2.0"
+      "from": "1.3.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/quiverai request identity to 2.0.95.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Support Arrow 2.5 and Telos, model-specific sampling and per-image MIME types.",
+      "compatibility": "Requires SwiftAI core 2.0.0 for per-image media types."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-quiverai",
   "upstream": [
     {
       "name": "@ai-sdk/quiverai",
-      "reviewedVersion": "2.0.95",
+      "reviewedVersion": "2.0.103",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.quiverAI`, `OpenAICompatibleResponsesModel`, `QuiverAITools`, `QuiverAIImageModel`, `QuiverAIProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-quiverai/Porting/map.json and the package test suite. Matching-release comparison for 2.0.95 to 2.0.103.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-i4kTTrZDBeNDC4A8hRWdyPq3NB3zx2Ek4c8lqdL1Hc3XaU3LMJYFeB9AhcZMj4/re34Vk5YdOqQOp9MBtffPWg==",
-      "sourceRef": "npm:@ai-sdk/quiverai@2.0.95",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-tXXBzuNNxy24pDAmMw3nrrZH8ywlchkugPhQChC1udK4R9oY/iUWUvUmyfwqmqj9ebqL/rcaD95S2iqJiqjbcA==",
+      "sourceRef": "npm:@ai-sdk/quiverai@2.0.103",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/quiverai request identity to 2.0.95."
+      "contractReview": "Add Arrow 2.5 and Telos, model-specific sampling, per-image MIME types, SVG animation and editing, and error metadata in generation and streaming. Native configuration replaces JS workflow serialization."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -62,7 +62,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Porting/map.json",
-      "sha256": "832e82d255f1ef4cbf1748c171ee24eb42689f838f41888ddbba54bde3a3e2e9"
+      "sha256": "03d8235e9de8c8ba5642f938f6f5a849bb6994384583a14b806b6113d78973f5"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/README.md",
@@ -70,11 +70,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/ImageInputCapabilities.swift",
-      "sha256": "9de5d2a06c525ac3856f9374430fc3a11d5c2e6af78df48edd6c686501685ae9"
+      "sha256": "89658540bbb77ab36a7ab5891d16b0bedd1d2744e80e8f3c1912177b872f6a07"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/PublishedModelCapabilities.swift",
-      "sha256": "2e1dbf112d9b044b9ec62c73288883e61f976be83ba84240efaab3e47debdb23"
+      "sha256": "10e3c389effc5127f0990ef597e148904589ff452eed5e604781b0a6a78f421a"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/QuiverAIErrors.swift",
@@ -82,11 +82,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/QuiverAIModels.swift",
-      "sha256": "3940885df4144152ca66a8023a4edae1382c787959fc725fc729d323936d8f84"
+      "sha256": "947ce8a5d3c8f7b3f3db6702a504916645e37a071c543842040a094b75c5b4f0"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Sources/SwiftAIQuiverAI/QuiverAIProvider.swift",
-      "sha256": "68cfb11f9139f65749e0746ce84ec6d852f8476e9f4e52863bb1e2a3dffd7d32"
+      "sha256": "8583602363b40c9e4af6c438343d29d2c16224aaf2df49ec495e544726013b8f"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/FixtureDownloadTransport.swift",
@@ -94,11 +94,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/QuiverAIProviderTests.swift",
-      "sha256": "cf3aa758f65d31f3cbf7845c6a3ad3516e5459b3724e2f0aa51930dd2a92c642"
+      "sha256": "907d72fb36b46137c3941b0aae5561cd40a926c677db3f87bff60e7a0c957758"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/QuiverResponsesCompatibilityTests.swift",
-      "sha256": "d3e6acfbb861e2ca081e533232c0326b0f8831ea08ee95d7ba13153c826c4d26"
+      "sha256": "057c3fd243a13233b9f13abe6069d7d8c545180e51d0b1f30c6c51f223e3f65b"
     },
     {
       "canonicalPath": "Packages/swift-ai-quiverai/Tests/SwiftAIQuiverAITests/TestSupport.swift",
